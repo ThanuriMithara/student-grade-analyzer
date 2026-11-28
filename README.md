@@ -11,4 +11,15 @@ assigns a grade, shows Pass/Fail, and saves report cards to a file.
 - Class summary with top student
 
 ## How to run
-python main.py
+
+Open a terminal in the project folder and start the desktop app:
+
+```sh
+python app.py
+```
+
+Enter a student's name and marks for Maths, Science, and English. Select
+**Calculate** to see the results, then **Save report** to append them to
+`reports.txt`. The desktop app uses Python's Tkinter module.
+
+Run `python main.py` for the terminal version and its class summary.
